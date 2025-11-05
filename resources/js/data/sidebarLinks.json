@@ -1,0 +1,139 @@
+{
+    "siswa": [
+        {
+            "link": "/siswa/dashboard",
+            "name": "Dashboard",
+            "icon": "ic:baseline-home"
+        },
+        {
+            "category": "Akademik",
+            "icon": "ph:student-fill",
+            "links": [
+                {
+                    "link": "/siswa/presensi",
+                    "name": "Presensi"
+                },
+                {
+                    "link": "/siswa/nilai",
+                    "name": "Nilai"
+                },
+                {
+                    "link": "/siswa/prestasi",
+                    "name": "Prestasi"
+                },
+                {
+                    "link": "/siswa/tryout",
+                    "name": "Tryouts"
+                },
+                {
+                    "link": "/siswa/mapel",
+                    "name": "Mapel"
+                }
+            ]
+        }
+    ],
+    "guru": [
+        {
+            "link": "/guru/siswa",
+            "name": "Siswa Aktif",
+            "icon": "fa-solid:users"
+        },
+        {
+            "link": "/guru/presensi",
+            "name": "Presensi",
+            "icon": "material-symbols-light:check-box-outline"
+        },
+        {
+            "link": "/guru/nilai",
+            "name": "Nilai",
+            "icon": "material-symbols-light:library-books-sharp"
+        },
+        {
+            "link": "/guru/laporan",
+            "name": "Rapor",
+            "icon": "bxs:report"
+        }
+    ],
+    "admin": [
+        {
+            "link": "/admin/dashboard",
+            "name": "Dashboard",
+            "icon": "ic:baseline-home"
+        },
+        {
+            "category": "Akademik",
+            "icon": "material-symbols-light:library-books-sharp",
+            "links": [
+                {
+                    "link": "/admin/kelas",
+                    "name": "Kelas"
+                },
+                {
+                    "link": "/admin/matapelajaran",
+                    "name": "Matpel"
+                },
+                {
+                    "link": "/admin/nilai",
+                    "name": "Nilai"
+                },
+                {
+                    "link": "/admin/presensi",
+                    "name": "Presensi"
+                },
+                {
+                    "link": "/admin/prestasi",
+                    "name": "Prestasi"
+                },
+                {
+                    "link": "/admin/tryout",
+                    "name": "Tryout"
+                }
+            ]
+        },
+        {
+            "category": "Kurikulum",
+            "icon": "mdi:google-classroom",
+            "links": [
+                {
+                    "link": "/admin/tahunajaran",
+                    "name": "Tahun Ajaran"
+                },
+                {
+                    "link": "/admin/mengajar",
+                    "name": "Mengajar"
+                },
+                {
+                    "link": "/admin/aturkelas",
+                    "name": "Atur Kelas"
+                }
+            ]
+        },
+        {
+            "category": "Data Master",
+            "icon": "fa-solid:users",
+            "links": [
+                {
+                    "link": "/admin/siswa",
+                    "name": "Siswa"
+                },
+                {
+                    "link": "/admin/guru",
+                    "name": "Guru"
+                },
+                {
+                    "link": "/admin/user",
+                    "name": "User"
+                },
+                {
+                    "link": "/admin/orangtua",
+                    "name": "Orangtua"
+                }
+            ]
+        },
+        {
+            "link": "/admin/laporan",
+            "name": "Rapor",
+            "icon": "bxs:report"
+        }
+    ]
+}

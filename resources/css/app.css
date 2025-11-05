@@ -1,0 +1,125 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');@import 'tailwindcss';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-poppins: "Poppins", sans-serif;
+    --font-inter: "Inter", sans-serif;
+    --color-primary: #4B49AC;
+    --color-secondary:#F5F7FF;
+    --color-tahiti: #3ab7bf;
+    --color-theadtext: #767676;
+    --color-tcontent : #414141;
+    --color-bgtheader : #F7F7F7;
+    --color-tborder: #DEDEDE;
+    --color-nonactive: #b9b8ee;
+    --color-profile: #4A2D6F;
+    --color-btnblue: #2A34FC;
+    --color-btnbluedark: #0d18fb;
+    --color-btnpurple: #7300FF;
+    --color-btnpurpledark: #6700e5;
+    --color-uploadformat: #B3B2B2;
+    --breakpoint-xs: 30rem;
+}
+
+@layer components {
+    .flex-center {
+        @apply flex items-center;
+    }
+
+    .button {
+        @apply px-2.5 py-1 md:px-3.5 md:py-2 rounded-xs text-white font-semibold text-xs sm:text-sm md:text-base self-start
+    }
+
+    .button2 {
+        @apply p-1.5 md:p-2.5 rounded-xs text-white font-bold text-xs sm:text-sm md:text-base
+    }
+
+    .heading2 {
+        @apply text-primary font-bold my-3 text-lg lg:text-xl
+    }
+
+    .thead-text {
+        @apply px-2 py-2.5 border border-tborder text-xs md:text-sm 
+    }
+
+    .tbody-text {
+        @apply p-1.5 border-x border-b border-tborder text-center text-xs md:text-sm
+    }
+}
+
+.Toastify__toast  {
+max-width: 356px !important;
+min-height: auto !important;
+padding: 1rem!important;
+font-size: 13px;
+font-weight: 500 !important;
+border-radius: 0.8rem !important;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+background-color: white !important;
+color: #000000 !important;
+display: flex !important;
+align-items: center !important;
+font-family: "Poppins", sans-serif !important;
+}
+
+.Toastify__toast--success {
+background-color: #ecfdf5 !important;
+color: #166534 !important;
+}
+
+.Toastify__toast--error   {
+background-color: #fef2f2 !important;
+color: #7f1d1d !important;
+}
+
+.Toastify__toast--info   {
+background-color: #f0f8ff !important;
+color: #1a7cdf !important;
+}
+
+.Toastify__toast-body {
+flex: 1;
+margin: 0 !important;
+padding: 0 !important;
+}
+
+
+  /* Untuk Chrome, Safari, dan Edge (webkit-based) */
+html::-webkit-scrollbar {
+display: none;
+}
+
+  /* Untuk Firefox */
+html {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE 10+ */
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    /* Revert text color */
+    -webkit-text-fill-color: black !important;
+    color: black !important;
+    caret-color: black !important;
+
+    /* Revert background color */
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+.scrollbar-hide {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;  /* IE 10+ */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
